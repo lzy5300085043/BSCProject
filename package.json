@@ -1,0 +1,23 @@
+{
+  "name": "demojsporject",
+  "version": "1.0.0",
+  "description": "BSC智能合约调用入门项目（Java开发者友好）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "read": "node index.js read",
+    "transfer": "node index.js transfer",
+    "estimate": "node index.js estimate",
+    "listen": "node index.js listen",
+    "history": "node index.js history",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["bsc", "blockchain", "smart-contract", "ethers", "web3"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0"
+  }
+}
